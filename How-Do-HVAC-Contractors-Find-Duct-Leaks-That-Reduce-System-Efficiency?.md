@@ -6,6 +6,7 @@ Your HVAC system may be performing sub-optimally even though you haven't experie
 
 This issue is often difficult to detect because the sources of duct leaks are usually concealed in areas such as attics, crawl spaces, or wall cavities that owners do not regularly access. It is entirely possible for a building to exhibit all of the hallmarks of inefficiency without the owner being able to attribute the problem to the ducts.
 
+
 That is why contractors tend to approach duct leaks from a performance perspective rather than a detection perspective. The contractors need to determine whether or not the air is actually being distributed to its destination points. In essence, this means assessing whether or not the system is producing air properly.
 
 **Air Delivery Tells The Truth**
@@ -20,6 +21,7 @@ One of the most effective methods contractors use to detect duct leaks is to ana
 
 Contractors also perform static pressure testing to determine the amount of strain on the system during air conveyance. Although high static pressure could indicate a restriction somewhere in the system, taking measurements will also show whether there is a loss in air volume or whether the system is operating under conditions where the delivery does not meet expectations. With low air volume at the registers and all other factors normal, contractors begin to wonder whether there is any loss of conditioned air before it reaches the occupied areas.
 
+
 The reason for this approach is that if the ductwork has holes, the system's overall efficiency changes entirely. In other words, if there are any losses due to leaky ductwork, the blower would be pushing air, but the house would not benefit from it.
 
 
@@ -27,9 +29,12 @@ The reason for this approach is that if the ductwork has holes, the system's ove
 
 Duct leaks will be detected using a combination of techniques, including observations at the room level, airflow assessment, pressure testing, visual examination, temperature testing, and, where necessary, leakage diagnosis for HVAC contractors. This approach is important because duct leaks are unlikely to be evident from observations within the room. The leakage can manifest as performance issues, longer running times, and reduced delivery before any physical damage is observed.
 
+
 From a property management standpoint, it would mean that a system that is running but performing poorly does not necessarily require new equipment. It requires an analysis of the duct system conveying the air. In addition to sealing duct leaks, the HVAC contractor will improve efficiency, ensure consistent comfort, and eliminate energy waste caused by those leaks.
 
 
 [Semper Fi Heating and Cooling](https://www.semperfiheatingcooling.com/tucson-service-area/)
+
 **Address:** 1775 S Pantano Rd suite 140, Tucson, AZ, 85710
+
 **Phone:** 520-200-1074
